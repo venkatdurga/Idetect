@@ -367,7 +367,7 @@ const startSpoofDetection = async () => {
 
                     // Spoof detection based on face size (40% threshold)
                     let label = 'Spoof'; // Default to 'Spoof' unless proven otherwise
-                    if (faceOccupancy >= 0.08 && faceOccupancy <= 0.16) {
+                    if (faceOccupancy >= 0.02 && faceOccupancy <= 0.16) {
                         // If the face occupies 40% or more, proceed with further checks
                         const videoCrop = getImage(videoForSFMatch, sizeNew, startNew);
                         const logits = tf.tidy(() => {
